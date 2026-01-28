@@ -1,0 +1,18 @@
+body {
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+.mainbox {
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 100px;
+}
+img {
+    width: 100%;
+    border: 5px solid white;
+}
+h1 {
+    font-family: "Caveat", cursive;
+    text-transform: uppercase;
+}
